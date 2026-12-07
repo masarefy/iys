@@ -69,7 +69,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <body>
 <header><div class="wrap nav">
 <a class="logo" href="#home"><div class="lm">IYS</div><div><b>In Your Service</b><small data-t="tag"></small></div></a>
-<nav class="links" id="nv"><a href="#home" data-t="nHome"></a><a href="#about" data-t="nAbout"></a><a href="#services" data-t="nServ"></a><a href="#quote" data-t="nQuote"></a><a href="#contact" data-t="nContact"></a></nav>
+<nav class="links" id="nv"><a href="#home" data-t="nHome"></a><a href="#about" data-t="nAbout"></a><a href="#services" data-t="nServ"></a><a href="#quote" data-t="nQuote"></a><a href="#careers" data-t="nCar"></a><a href="#contact" data-t="nContact"></a></nav>
 <div class="tools"><button class="lang" id="lg">EN</button><a class="btn sm" href="#quote" data-t="nQuote"></a><button class="burger" id="bg" aria-label="menu">&#9776;</button></div>
 </div></header>
 
@@ -129,6 +129,20 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </form></div>
 </section>
 
+<section class="page" id="p-careers">
+<div class="ph"><div class="wrap"><h1 data-t="jT"></h1><p data-t="jS"></p></div></div>
+<div class="wrap"><form class="formbox" id="jf">
+<label data-t="jRole"></label><select name="role" id="jrole"></select>
+<div class="row2"><div><label data-t="fName"></label><input name="name" required></div><div><label data-t="fPhone"></label><input name="phone" type="tel" inputmode="tel" required></div></div>
+<div class="row2"><div><label data-t="fCity"></label><input name="city" required></div><div><label data-t="jAge"></label><input name="age" inputmode="numeric"></div></div>
+<div class="row2"><div><label data-t="jExp"></label><select name="exp" id="jexp"></select></div><div><label data-t="jAvail"></label><select name="avail" id="javail"></select></div></div>
+<label data-t="jAbout"></label><textarea name="notes" data-p="jAboutP"></textarea>
+<button class="btn" style="width:100%;margin-top:16px" type="submit" data-t="jSend"></button>
+<p class="note" data-t="jNote"></p>
+<div class="ok" id="jok"></div>
+</form></div>
+</section>
+
 <section class="page" id="p-contact">
 <div class="ph"><div class="wrap"><h1 data-t="cT"></h1><p data-t="cS"></p></div></div>
 <div class="sec"><div class="wrap"><div class="grid g2"><div class="card">
@@ -137,7 +151,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div class="ci"><div class="ic" style="margin:0"><svg viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><b data-t="cAd"></b><span id="cad"></span></div></div>
 <div class="ci"><div class="ic" style="margin:0"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b data-t="cHr"></b><span id="chr"></span></div></div>
 <p class="warn" data-t="cWarn"></p></div>
-<div class="card"><h3 data-t="cFormT"></h3><p data-t="cFormP" style="margin-bottom:16px"></p><a class="btn" href="#quote" data-t="cta1"></a></div></div></div></div>
+<div class="card"><h3 data-t="cFormT"></h3><p data-t="cFormP" style="margin-bottom:16px"></p><a class="btn" href="#quote" data-t="cta1"></a></div></div>
+<div class="grid g2" style="margin-top:22px"><div class="card"><h3 data-t="socT"></h3><div id="soc" style="margin-top:12px"></div></div>
+<div class="card"><h3 data-t="payT"></h3><div id="pay" style="margin-top:12px"></div></div></div></div></div>
 </section>
 </main>
 
@@ -146,8 +162,24 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <script>
 // CONTACT SETTINGS: replace the placeholders below when the real details arrive.
 var CFG={phone:"",phoneShow:"",email:"",emailShow:"",address:"",hours:""};
+// SOCIAL LINKS: paste full URLs. Empty = shows "coming soon". Example: instagram:"https://instagram.com/yourpage"
+var SOCIAL={instagram:"",facebook:"",tiktok:"",whatsapp:""};
+// PAYMENT METHODS ACCEPTED: list them as text, e.g. ["نقدًا عند التنفيذ","تحويل بنكي","InstaPay","فودافون كاش"]. Empty = placeholder. No online payment on this site.
+var PAY={ar:[],en:[]};
 var T={
 tag:["في خدمتك","At your service"],
+nCar:["وظائف","Careers"],
+jT:["انضم لفريقنا","Join our team"],jS:["قدّم طلب توظيف وسنتواصل معك عند توفر وظيفة مناسبة.","Send a job application and we will contact you when a suitable role opens."],
+jRole:["الوظيفة المطلوبة","Position"],jAge:["السن","Age"],jExp:["الخبرة","Experience"],jAvail:["نظام العمل","Work type"],
+jAbout:["نبذة عنك (اختياري)","About you (optional)"],jAboutP:["أي خبرات أو معلومات تحب نعرفها","Anything you want us to know"],
+jSend:["تجهيز طلب التوظيف","Prepare application"],jNote:["لا تكتب رقم بطاقة أو بيانات حساسة. بياناتك تُستخدم للتواصل بخصوص الوظيفة فقط.","Do not enter ID numbers or sensitive data. Your details are used only to contact you about the job."],
+jReq:["طلب توظيف - IYS","Job application - IYS"],jOkT:["تم تجهيز طلبك","Your application is ready"],jOkNo:["خدمة الإرسال الإلكتروني ستتفعل قريبًا. حاليًا انسخ الطلب وأرسله لنا عند توفر رقم التواصل.","Online sending will be enabled soon. For now copy the application and send it to us once the contact number is available."],
+jr1:["عامل/ة نظافة","Cleaner"],jr2:["مشرف/ة فريق","Team supervisor"],jr3:["سائق","Driver"],jr4:["خدمة عملاء","Customer service"],jr5:["وظيفة أخرى","Other"],
+je1:["بدون خبرة","No experience"],je2:["أقل من سنة","Under 1 year"],je3:["من 1 إلى 3 سنوات","1 to 3 years"],je4:["أكثر من 3 سنوات","Over 3 years"],
+ja1:["دوام كامل","Full time"],ja2:["دوام جزئي","Part time"],ja3:["حسب الطلب","On call"],
+lRole:["الوظيفة","Position"],lAge:["السن","Age"],lExp:["الخبرة","Experience"],lAvail:["نظام العمل","Work type"],
+socT:["تابعنا","Follow us"],soonS:["سيضاف قريبًا","Coming soon"],payT:["طرق الدفع المتاحة","Payment methods"],
+payS:["سيتم الإعلان عن طرق الدفع قريبًا. يتم الاتفاق على السعر والدفع بعد المعاينة، ولا يوجد دفع إلكتروني على الموقع.","Payment methods will be announced soon. Price and payment are agreed after inspection; there is no online payment on this site."],
 nHome:["الرئيسية","Home"],nAbout:["من نحن","About"],nServ:["خدماتنا","Services"],nQuote:["اطلب عرض سعر","Request a quote"],nContact:["تواصل معنا","Contact"],
 h1a:["نظافة داخلية متقنة،","Careful interior cleaning,"],h1b:["لبيتك وعمارتك ومكتبك ومسجدك","for your home, building, office and mosque"],
 hSub:["اطلب عرض سعر في دقيقتين، وسنرد عليك بالسعر وموعد التنفيذ.","Request a quote in two minutes. We reply with a price and a date."],
@@ -213,7 +245,12 @@ function apply(){
  $("#svl").innerHTML=SV.map(function(s){return cardHtml(s,"svc")}).join("");
  $("#cph").textContent=CFG.phoneShow||t("ph");$("#cem").textContent=CFG.emailShow||t("em");$("#cad").textContent=CFG.address||t("ad");$("#chr").textContent=CFG.hours||t("hr");
  if(!CFG.phoneShow&&!CFG.emailShow&&!CFG.address)$(".warn").style.display="";else $(".warn").style.display="none";
- $("#ok").style.display="none";
+ $("#ok").style.display="none";$("#jok").style.display="none";
+ var jo=function(id,ks){var el=$(id),v=el.selectedIndex;el.innerHTML=ks.map(function(k){return "<option>"+t(k)+"</option>"}).join("");el.selectedIndex=v>0?v:0};
+ jo("#jrole",["jr1","jr2","jr3","jr4","jr5"]);jo("#jexp",["je1","je2","je3","je4"]);jo("#javail",["ja1","ja2","ja3"]);
+ var sn=[["instagram","Instagram"],["facebook","Facebook"],["tiktok","TikTok"],["whatsapp","WhatsApp"]];
+ $("#soc").innerHTML=sn.map(function(x){var u=SOCIAL[x[0]];return '<div class="ci"><b style="min-width:90px">'+x[1]+'</b>'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener" dir="ltr" style="color:var(--navy);font-weight:700">'+esc(u.replace(/^https?:\/\/(www\.)?/,""))+'</a>':'<span class="tag">'+t("soonS")+'</span>')+'</div>'}).join("");
+ var pl=PAY[L()?"en":"ar"];$("#pay").innerHTML=pl.length?'<ul style="padding-inline-start:20px;color:var(--mut)">'+pl.map(function(m){return "<li>"+esc(m)+"</li>"}).join("")+'</ul>':'<p style="color:var(--mut);font-size:14px">'+t("payS")+'</p>';
  document.title=L()?"IYS - In Your Service | Cleaning company in Egypt":"IYS - In Your Service | شركة نظافة في مصر";
 }
 function route(){var h=(location.hash||"#home").slice(1);if(!document.getElementById("p-"+h))h="home";
@@ -232,6 +269,15 @@ $("#qf").onsubmit=function(e){e.preventDefault();var f=e.target,s=summary(f),ok=
  ok.innerHTML='<b>'+t("okT")+'</b><p style="margin-top:6px">'+(CFG.phone?"":t("okNo"))+'</p><pre>'+esc(s)+'</pre>'+wa+'<button type="button" class="btn sm o" id="cp" style="color:#0b1f3a;border-color:#0b1f3a">'+t("copy")+'</button>';
  ok.style.display="block";
  $("#cp").onclick=function(){var b=this;(navigator.clipboard?navigator.clipboard.writeText(s):Promise.reject()).then(function(){b.textContent=t("copied")}).catch(function(){var r=document.createRange();r.selectNodeContents(ok.querySelector("pre"));var se=getSelection();se.removeAllRanges();se.addRange(r)})};
+ ok.scrollIntoView({behavior:"smooth",block:"center"})};
+function jsum(f){var g=function(n){return f[n].value.trim()};
+ var rows=[[t("lRole"),g("role")],[t("lName"),g("name")],[t("lPh"),g("phone")],[t("lCity"),g("city")],[t("lAge"),g("age")],[t("lExp"),g("exp")],[t("lAvail"),g("avail")],[t("lNotes"),g("notes")]];
+ return t("jReq")+"\n"+rows.filter(function(r){return r[1]}).map(function(r){return r[0]+": "+r[1]}).join("\n")}
+$("#jf").onsubmit=function(e){e.preventDefault();var s=jsum(e.target),ok=$("#jok");
+ var wa=CFG.phone?'<a class="btn sm" target="_blank" rel="noopener" href="https://wa.me/'+CFG.phone+'?text='+encodeURIComponent(s)+'">'+t("okWa")+'</a> ':"";
+ ok.innerHTML='<b>'+t("jOkT")+'</b><p style="margin-top:6px">'+(CFG.phone?"":t("jOkNo"))+'</p><pre>'+esc(s)+'</pre>'+wa+'<button type="button" class="btn sm o" id="jcp" style="color:#0b1f3a;border-color:#0b1f3a">'+t("copy")+'</button>';
+ ok.style.display="block";
+ $("#jcp").onclick=function(){var b=this;(navigator.clipboard?navigator.clipboard.writeText(s):Promise.reject()).then(function(){b.textContent=t("copied")}).catch(function(){var r=document.createRange();r.selectNodeContents(ok.querySelector("pre"));var se=getSelection();se.removeAllRanges();se.addRange(r)})};
  ok.scrollIntoView({behavior:"smooth",block:"center"})};
 apply();route();
 </script>
