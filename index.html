@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IYS - In Your Service | شركة نظافة</title>
+<meta name="description" content="IYS - In Your Service: شركة نظافة داخلية للمنازل والعمارات والمكاتب والمساجد في مصر. اطلب عرض سعر.">
+<meta name="theme-color" content="#0b1f3a">
+<style>
+:root{--navy:#0b1f3a;--navy2:#143a63;--gold:#c9a227;--bg:#f6f4ee;--ink:#0b1f3a;--mut:#5a6b86}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",Tahoma,"Noto Sans Arabic","DejaVu Sans",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px}
+.lm{width:42px;height:42px;border-radius:10px;background:var(--gold);color:var(--navy);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:17px}
+.logo b{display:block;font-size:15px;line-height:1.2}.logo small{color:var(--gold);font-size:11px}
+nav.links{display:flex;gap:6px}
+nav.links a{padding:8px 12px;border-radius:8px;font-size:14px;color:#d8dee9}
+nav.links a.on,nav.links a:hover{color:var(--gold);background:rgba(255,255,255,.07)}
+.tools{display:flex;gap:10px;align-items:center}
+.lang{border:1px solid #4a5f80;background:none;color:#fff;border-radius:6px;padding:6px 12px;font-size:13px;cursor:pointer;font-family:inherit}
+.btn{display:inline-block;background:var(--gold);color:var(--navy);padding:12px 26px;border-radius:8px;font-weight:700;font-size:15px;border:0;cursor:pointer;font-family:inherit}
+.btn.sm{padding:9px 18px;font-size:14px}
+.btn.o{background:none;border:1px solid var(--gold);color:var(--gold)}
+.burger{display:none;background:none;border:1px solid #4a5f80;color:#fff;border-radius:6px;padding:6px 10px;font-size:18px;cursor:pointer}
+main{min-height:60vh}.page{display:none}.page.on{display:block}
+.hero{background:linear-gradient(120deg,var(--navy),var(--navy2));color:#fff;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset-inline-start:-140px;bottom:-170px;width:420px;height:420px;border-radius:50%;border:60px solid rgba(201,162,39,.12)}
+.hero .wrap{display:flex;gap:40px;align-items:center;justify-content:space-between;padding-top:70px;padding-bottom:80px;position:relative;z-index:1}
+.hero h1{font-size:42px;line-height:1.35;font-weight:800;max-width:560px}.hero h1 span{color:var(--gold)}
+.hero p.s{margin-top:16px;font-size:17px;color:#c7d2e3;max-width:520px}
+.cta{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+.qf{background:#fff;color:var(--ink);border-radius:16px;padding:26px;width:400px;max-width:100%;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.qf h3{font-size:18px;margin-bottom:12px}
+label{display:block;font-size:13px;font-weight:600;margin:10px 0 4px}
+input,select,textarea{width:100%;border:1px solid #d5dbe5;border-radius:8px;padding:11px 12px;font-size:15px;font-family:inherit;background:#fff;color:var(--ink)}
+textarea{min-height:90px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+.sec{padding:56px 0}.sec h2{font-size:28px;text-align:center;margin-bottom:8px}
+.sec .lead{text-align:center;color:var(--mut);max-width:640px;margin:0 auto 32px}
+.grid{display:grid;gap:18px}.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:#fff;border-radius:14px;padding:24px 20px;box-shadow:0 4px 16px rgba(11,31,58,.08)}
+.card h3{font-size:17px;margin-bottom:6px}.card p{font-size:14px;color:var(--mut)}
+.num{width:40px;height:40px;border-radius:50%;background:var(--navy);color:var(--gold);font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.svc{background:var(--navy);color:#fff;border-bottom:4px solid var(--gold)}.svc p{color:#b9c6da}
+.pr{margin-top:14px;padding-top:12px;border-top:1px solid rgba(201,162,39,.35);font-size:13px}.pr b{color:#c9a227;font-size:17px}.pr small{display:block;margin-top:3px;opacity:.75;font-size:12px}.pnote{margin:0 0 22px;text-align:center;font-size:14px;color:var(--mut)}.ic{width:46px;height:46px;border-radius:12px;background:rgba(201,162,39,.15);display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.ic svg{width:26px;height:26px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.band{background:var(--navy);color:#fff;text-align:center;padding:46px 20px}.band h2{margin-bottom:14px}
+.ph{padding:44px 0 30px;background:linear-gradient(120deg,var(--navy),var(--navy2));color:#fff;text-align:center}.ph h1{font-size:32px}.ph p{color:#c7d2e3;margin-top:6px}
+.formbox{max-width:680px;margin:36px auto 60px;background:#fff;border-radius:16px;padding:28px;box-shadow:0 8px 30px rgba(11,31,58,.1)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.note{font-size:12.5px;color:var(--mut);margin-top:10px}
+.ok{background:#e8f6ec;border:1px solid #a9d9b8;border-radius:10px;padding:16px;margin-top:14px;display:none;font-size:14px}
+.ok pre{white-space:pre-wrap;font-family:inherit;margin:8px 0;background:#fff;border-radius:8px;padding:10px;font-size:13px}
+.warn{background:#fff6dd;border:1px solid #e6cf85;border-radius:10px;padding:12px;font-size:13px;margin-top:12px}
+.ci{display:flex;gap:12px;align-items:flex-start;margin-bottom:16px}.ci b{display:block;font-size:14px}.ci span{color:var(--mut);font-size:14px}
+.tag{display:inline-block;background:#fff6dd;color:#8a6a00;border-radius:6px;padding:1px 8px;font-size:12px;font-weight:700}
+footer{background:var(--navy);color:#9fb0cb;padding:30px 0;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:900px){.hero .wrap{flex-direction:column;align-items:stretch;padding-top:44px;padding-bottom:50px}.hero h1{font-size:32px}.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:1fr}.qf{width:100%}
+ nav.links{display:none;position:absolute;top:68px;inset-inline:0;background:var(--navy);flex-direction:column;padding:10px 20px 16px}nav.links.open{display:flex}.burger{display:block}.tools .btn{display:none}}
+@media(max-width:560px){.g4,.g2,.row2{grid-template-columns:1fr}.sec{padding:40px 0}.hero h1{font-size:28px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#home"><div class="lm">IYS</div><div><b>In Your Service</b><small data-t="tag"></small></div></a>
+<nav class="links" id="nv"><a href="#home" data-t="nHome"></a><a href="#about" data-t="nAbout"></a><a href="#services" data-t="nServ"></a><a href="#quote" data-t="nQuote"></a><a href="#contact" data-t="nContact"></a></nav>
+<div class="tools"><button class="lang" id="lg">EN</button><a class="btn sm" href="#quote" data-t="nQuote"></a><button class="burger" id="bg" aria-label="menu">&#9776;</button></div>
+</div></header>
+
+<main>
+<section class="page" id="p-home">
+<div class="hero"><div class="wrap"><div>
+<h1><span data-t="h1a"></span><br><span style="color:#fff" data-t="h1b"></span></h1>
+<p class="s" data-t="hSub"></p>
+<div class="cta"><a class="btn" href="#quote" data-t="cta1"></a><a class="btn o" href="#services" data-t="cta2"></a></div></div>
+<form class="qf" id="qf0"><h3 data-t="qfT"></h3>
+<label data-t="fSvc"></label><select name="svc" class="svcsel"></select>
+<label data-t="fName"></label><input name="name" required>
+<label data-t="fPhone"></label><input name="phone" type="tel" inputmode="tel" required>
+<button class="btn" style="width:100%;margin-top:14px" type="submit" data-t="fNext"></button></form>
+</div></div>
+<div class="sec"><div class="wrap"><h2 data-t="howT"></h2><p class="lead" data-t="howS"></p>
+<div class="grid g4">
+<div class="card"><div class="num">1</div><h3 data-t="s1t"></h3><p data-t="s1p"></p></div>
+<div class="card"><div class="num">2</div><h3 data-t="s2t"></h3><p data-t="s2p"></p></div>
+<div class="card"><div class="num">3</div><h3 data-t="s3t"></h3><p data-t="s3p"></p></div>
+<div class="card"><div class="num">4</div><h3 data-t="s4t"></h3><p data-t="s4p"></p></div></div></div></div>
+<div class="sec" style="padding-top:10px"><div class="wrap"><h2 data-t="svT"></h2><p class="lead" data-t="svS"></p><div class="grid g4" id="svh"></div></div></div>
+<div class="band"><h2 data-t="bandT"></h2><a class="btn" href="#quote" data-t="cta1"></a></div>
+</section>
+
+<section class="page" id="p-about">
+<div class="ph"><div class="wrap"><h1 data-t="aboutT"></h1><p data-t="aboutS"></p></div></div>
+<div class="sec"><div class="wrap"><div class="grid g2">
+<div class="card"><h3 data-t="a1t"></h3><p data-t="a1p"></p></div>
+<div class="card"><h3 data-t="a2t"></h3><p data-t="a2p"></p></div></div>
+<h2 style="margin-top:44px" data-t="valT"></h2><p class="lead"></p>
+<div class="grid g3">
+<div class="card"><h3 data-t="v1t"></h3><p data-t="v1p"></p></div>
+<div class="card"><h3 data-t="v2t"></h3><p data-t="v2p"></p></div>
+<div class="card"><h3 data-t="v3t"></h3><p data-t="v3p"></p></div></div></div></div>
+</section>
+
+<section class="page" id="p-services">
+<div class="ph"><div class="wrap"><h1 data-t="svT"></h1><p data-t="svS"></p></div></div>
+<div class="sec"><div class="wrap"><p class="pnote" data-t="pnote"></p><div class="grid g2" id="svl"></div>
+<div class="card" style="margin-top:22px"><h3 data-t="soonT"></h3><p data-t="soonP"></p></div>
+<div style="text-align:center;margin-top:30px"><a class="btn" href="#quote" data-t="cta1"></a></div></div></div>
+</section>
+
+<section class="page" id="p-quote">
+<div class="ph"><div class="wrap"><h1 data-t="qT"></h1><p data-t="qS"></p></div></div>
+<div class="wrap"><form class="formbox" id="qf">
+<label data-t="fSvc"></label><select name="svc" class="svcsel"></select>
+<div class="row2"><div><label data-t="fName"></label><input name="name" required></div><div><label data-t="fPhone"></label><input name="phone" type="tel" inputmode="tel" required></div></div>
+<div class="row2"><div><label data-t="fCity"></label><input name="city" required></div><div><label data-t="fArea"></label><input name="area" inputmode="numeric" data-p="fAreaP"></div></div>
+<div class="row2"><div><label data-t="fFreq"></label><select name="freq" id="freq"></select></div><div><label data-t="fDate"></label><input name="date" type="date"></div></div>
+<label data-t="fEmail"></label><input name="email" type="email">
+<label data-t="fNotes"></label><textarea name="notes" data-p="fNotesP"></textarea>
+<button class="btn" style="width:100%;margin-top:16px" type="submit" data-t="fSend"></button>
+<p class="note" data-t="fNote"></p>
+<div class="ok" id="ok"></div>
+</form></div>
+</section>
+
+<section class="page" id="p-contact">
+<div class="ph"><div class="wrap"><h1 data-t="cT"></h1><p data-t="cS"></p></div></div>
+<div class="sec"><div class="wrap"><div class="grid g2"><div class="card">
+<div class="ci"><div class="ic" style="margin:0"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div><div><b data-t="cPh"></b><span dir="ltr" id="cph"></span></div></div>
+<div class="ci"><div class="ic" style="margin:0"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3z"/><path d="M3 6l9 7 9-7"/></svg></div><div><b data-t="cEm"></b><span dir="ltr" id="cem"></span></div></div>
+<div class="ci"><div class="ic" style="margin:0"><svg viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><b data-t="cAd"></b><span id="cad"></span></div></div>
+<div class="ci"><div class="ic" style="margin:0"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b data-t="cHr"></b><span id="chr"></span></div></div>
+<p class="warn" data-t="cWarn"></p></div>
+<div class="card"><h3 data-t="cFormT"></h3><p data-t="cFormP" style="margin-bottom:16px"></p><a class="btn" href="#quote" data-t="cta1"></a></div></div></div></div>
+</section>
+</main>
+
+<footer><div class="wrap"><div>&copy; IYS - In Your Service</div><div data-t="foot"></div></div></footer>
+
+<script>
+// CONTACT SETTINGS: replace the placeholders below when the real details arrive.
+var CFG={phone:"",phoneShow:"",email:"",emailShow:"",address:"",hours:""};
+var T={
+tag:["في خدمتك","At your service"],
+nHome:["الرئيسية","Home"],nAbout:["من نحن","About"],nServ:["خدماتنا","Services"],nQuote:["اطلب عرض سعر","Request a quote"],nContact:["تواصل معنا","Contact"],
+h1a:["نظافة داخلية متقنة،","Careful interior cleaning,"],h1b:["لبيتك وعمارتك ومكتبك ومسجدك","for your home, building, office and mosque"],
+hSub:["اطلب عرض سعر في دقيقتين، وسنرد عليك بالسعر وموعد التنفيذ.","Request a quote in two minutes. We reply with a price and a date."],
+cta1:["اطلب عرض سعر","Request a quote"],cta2:["تعرف على خدماتنا","See our services"],
+qfT:["طلب عرض سعر سريع","Quick quote request"],fSvc:["الخدمة المطلوبة","Service needed"],fName:["الاسم","Name"],fPhone:["رقم الجوال / واتساب","Mobile / WhatsApp number"],fNext:["أكمل الطلب","Continue"],
+howT:["كيف نعمل؟","How it works"],howS:["أربع خطوات بسيطة من الطلب إلى النظافة.","Four simple steps from request to a clean space."],
+s1t:["تطلب","You request"],s1p:["تملأ نموذج قصير بنوع المكان والمساحة والموقع.","Fill a short form with the place type, size and location."],
+s2t:["نرد بالسعر","We quote"],s2p:["نراجع طلبك ونرسل لك عرض سعر واضح بالجنيه المصري.","We review your request and send a clear price in EGP."],
+s3t:["نتفق على الموعد","We schedule"],s3p:["نحدد معك يومًا ووقتًا مناسبين.","We agree a suitable day and time with you."],
+s4t:["ننفذ ونتابع","We clean and follow up"],s4p:["ينفذ فريقنا العمل ونتأكد من رضاك.","Our team does the work and we check you are satisfied."],
+svT:["خدماتنا","Our services"],svS:["نظافة داخلية فقط، لأربعة أنواع من الأماكن.","Interior cleaning for four types of places."],
+pnote:["الأسعار تقريبية وللاسترشاد فقط. السعر النهائي يُحدد بعد المعاينة والاتفاق، ويكون قريبًا من هذه الأرقام حسب المساحة وحالة المكان.","Prices are indicative only. The final price is set after inspection and agreement, and stays close to these figures depending on size and condition."],soonT:["قريبًا","Coming later"],soonP:["نعمل على خدمات إضافية في مراحل قادمة. سنعلن عنها هنا عند توفرها.","We plan more services in later phases. They will be announced here when available."],
+bandT:["جاهز لمكان نظيف؟","Ready for a clean space?"],
+aboutT:["من نحن","About us"],aboutS:["شركة نظافة مصرية، اسمها يعبر عن مهمتها: في خدمتك.","An Egyptian cleaning company. Our name says it: in your service."],
+a1t:["من نحن","Who we are"],a1p:["IYS (In Your Service) شركة نظافة تعمل في السوق المصري، وتقدم نظافة داخلية للمنازل والعمارات السكنية والمكاتب والمساجد.","IYS (In Your Service) is a cleaning company working in the Egyptian market, offering interior cleaning for homes, residential buildings, offices and mosques."],
+a2t:["ماذا نقدم","What we offer"],a2p:["نستقبل طلبك، نحدد السعر بعد معرفة التفاصيل، وننفذ في الموعد المتفق عليه.","We receive your request, set the price once we know the details, and do the work on the agreed date."],
+valT:["كيف نعمل معك","How we work with you"],
+v1t:["سعر واضح","Clear price"],v1p:["نرسل لك السعر قبل التنفيذ، ولا نبدأ إلا بموافقتك.","We send the price before work starts, and begin only with your approval."],
+v2t:["احترام المكان","Respect for the place"],v2p:["نراعي خصوصية المنازل وقدسية المساجد وأوقات العمل في المكاتب.","We respect the privacy of homes, the sanctity of mosques, and office working hours."],
+v3t:["مواعيد مناسبة","Suitable timing"],v3p:["ننسق معك الموعد، ومنه خارج أوقات الصلاة للمساجد.","We agree the timing with you, including outside prayer times for mosques."],
+qT:["اطلب عرض سعر","Request a quote"],qS:["املأ البيانات وسنرد عليك بالسعر.","Fill in the details and we will reply with a price."],
+fCity:["المدينة / المحافظة","City / governorate"],fArea:["المساحة التقريبية (م²)","Approx. area (m²)"],fAreaP:["مثال: 120","e.g. 120"],
+fFreq:["عدد المرات","How often"],fDate:["التاريخ المفضل (اختياري)","Preferred date (optional)"],fEmail:["البريد الإلكتروني (اختياري)","Email (optional)"],
+fNotes:["ملاحظات (اختياري)","Notes (optional)"],fNotesP:["عدد الغرف أو الأدوار، أي تفاصيل مهمة","Number of rooms or floors, any important details"],
+fSend:["أرسل الطلب","Send request"],fNote:["بياناتك تُستخدم فقط للرد على طلبك.","Your details are used only to reply to your request."],
+fq1:["مرة واحدة","One time"],fq2:["أسبوعيًا","Weekly"],fq3:["شهريًا","Monthly"],fq4:["غير ذلك / لا أعرف","Other / not sure"],
+cT:["تواصل معنا","Contact us"],cS:["يسعدنا سماعك.","We are glad to hear from you."],
+cPh:["الهاتف / واتساب","Phone / WhatsApp"],cEm:["البريد الإلكتروني","Email"],cAd:["العنوان","Address"],cHr:["مواعيد العمل","Working hours"],
+cWarn:["بيانات التواصل هنا مؤقتة وسيتم تحديثها قريبًا.","These contact details are temporary and will be updated soon."],
+cFormT:["أسرع طريقة","The fastest way"],cFormP:["أرسل لنا طلب عرض السعر وسنرد عليك.","Send us a quote request and we will reply."],
+foot:["نظافة داخلية في مصر","Interior cleaning in Egypt"],
+okT:["تم تجهيز طلبك","Your request is ready"],
+okNo:["خدمة الإرسال الإلكتروني ستتفعل قريبًا. حاليًا انسخ الطلب أدناه وأرسله لنا عند توفر رقم التواصل.","Online sending will be switched on soon. For now, copy the request below and send it to us once the contact number is available."],
+okWa:["أرسل الطلب عبر واتساب","Send via WhatsApp"],copy:["نسخ الطلب","Copy request"],copied:["تم النسخ","Copied"],
+ph:["+20 XXX XXX XXXX (سيضاف قريبًا)","+20 XXX XXX XXXX (coming soon)"],em:["info@example.com (سيضاف قريبًا)","info@example.com (coming soon)"],
+ad:["مصر (العنوان سيضاف قريبًا)","Egypt (address coming soon)"],hr:["سيضاف قريبًا","Coming soon"],
+reqL:["طلب عرض سعر - IYS","Quote request - IYS"],lSvc:["الخدمة","Service"],lName:["الاسم","Name"],lPh:["الجوال","Mobile"],lCity:["المدينة","City"],lArea:["المساحة (م²)","Area (m²)"],lFreq:["عدد المرات","How often"],lDate:["التاريخ","Date"],lNotes:["ملاحظات","Notes"]
+};
+var SV=[
+{k:"home",ar:["تنظيف المنازل","شقق وفلل: غرف، مطابخ، حمامات، أرضيات وزجاج داخلي."],en:["Home cleaning","Apartments and villas: rooms, kitchens, bathrooms, floors and interior glass."],i:'<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>'},
+{k:"bld",ar:["تنظيف العمارات السكنية","مداخل، سلالم، ممرات، مصاعد والمناطق المشتركة."],en:["Residential buildings","Entrances, stairs, corridors, lifts and shared areas."],i:'<rect x="5" y="3" width="14" height="18"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/>'},
+{k:"off",ar:["تنظيف المكاتب","مكاتب وقاعات اجتماعات ومرافق، بما يناسب أوقات العمل."],en:["Office cleaning","Offices, meeting rooms and facilities, scheduled around working hours."],i:'<rect x="3" y="5" width="18" height="12" rx="1"/><path d="M8 21h8M12 17v4"/>'},
+{k:"msq",ar:["تنظيف المساجد","الداخل والسجاد والمرافق، بتنسيق خارج أوقات الصلاة."],en:["Mosque cleaning","Interior, carpets and facilities, scheduled outside prayer times."],i:'<path d="M12 3c-2 2-4 3-4 6h8c0-3-2-4-4-6z"/><path d="M6 9h12v11H6z"/><path d="M10 20v-4a2 2 0 0 1 4 0v4"/>'}];
+var lang=localStorage.getItem("iys.lang")||"ar";
+var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
+function L(){return lang==="en"?1:0}
+function t(k){return T[k][L()]}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+/* ===== PRICES: edit numbers here. from = starting price, to = typical upper end, unit: "visit" or "m2". Set from:0 to hide a price. ===== */
+var PRICES={home:{from:500,to:1500,unit:"visit"},bld:{from:1000,to:4000,unit:"visit"},off:{from:15,to:30,unit:"m2"},msq:{from:8,to:20,unit:"m2"}};
+function nf(n){return n.toLocaleString(lang==="en"?"en-US":"ar-EG")}
+function priceHtml(k){var p=PRICES[k];if(!p||!p.from)return"";var u=p.unit==="m2"?(L()?"/m²":" للمتر"):(L()?" / visit":" للزيارة");var c=L()?"EGP":"ج.م";
+return '<div class="pr"><span>'+(L()?"Starting from":"تبدأ من")+'</span> <b>'+nf(p.from)+" "+c+u+'</b>'+(p.to?'<small>'+(L()?"Typical range: ":"النطاق المعتاد: ")+nf(p.from)+"–"+nf(p.to)+" "+c+u+'</small>':"")+'</div>'}
+function cardHtml(s,cls){return '<div class="card '+cls+'"><div class="ic"><svg viewBox="0 0 24 24">'+s.i+'</svg></div><h3>'+(L()?s.en[0]:s.ar[0])+'</h3><p>'+(L()?s.en[1]:s.ar[1])+'</p>'+priceHtml(s.k)+'</div>'}
+function apply(){
+ document.documentElement.lang=lang;document.documentElement.dir=L()?"ltr":"rtl";
+ $$("[data-t]").forEach(function(e){e.textContent=t(e.dataset.t)});
+ $$("[data-p]").forEach(function(e){e.placeholder=t(e.dataset.p)});
+ $("#lg").textContent=L()?"ع":"EN";
+ $$(".svcsel").forEach(function(s){var v=s.value;s.innerHTML=SV.map(function(x){return '<option value="'+x.k+'">'+(L()?x.en[0]:x.ar[0])+'</option>'}).join("");if(v)s.value=v});
+ $("#freq").innerHTML=["fq1","fq2","fq3","fq4"].map(function(k){return '<option>'+t(k)+'</option>'}).join("");
+ $("#svh").innerHTML=SV.map(function(s){return cardHtml(s,"svc")}).join("");
+ $("#svl").innerHTML=SV.map(function(s){return cardHtml(s,"svc")}).join("");
+ $("#cph").textContent=CFG.phoneShow||t("ph");$("#cem").textContent=CFG.emailShow||t("em");$("#cad").textContent=CFG.address||t("ad");$("#chr").textContent=CFG.hours||t("hr");
+ if(!CFG.phoneShow&&!CFG.emailShow&&!CFG.address)$(".warn").style.display="";else $(".warn").style.display="none";
+ $("#ok").style.display="none";
+ document.title=L()?"IYS - In Your Service | Cleaning company in Egypt":"IYS - In Your Service | شركة نظافة في مصر";
+}
+function route(){var h=(location.hash||"#home").slice(1);if(!document.getElementById("p-"+h))h="home";
+ $$(".page").forEach(function(p){p.classList.toggle("on",p.id==="p-"+h)});
+ $$("nav.links a").forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+h)});
+ $("#nv").classList.remove("open");window.scrollTo(0,0)}
+window.addEventListener("hashchange",route);
+$("#lg").onclick=function(){lang=L()?"ar":"en";localStorage.setItem("iys.lang",lang);apply()};
+$("#bg").onclick=function(){$("#nv").classList.toggle("open")};
+function summary(f){var sv=SV.filter(function(x){return x.k===f.svc.value})[0],g=function(n){return f[n]?f[n].value.trim():""};
+ var rows=[[t("lSvc"),L()?sv.en[0]:sv.ar[0]],[t("lName"),g("name")],[t("lPh"),g("phone")],[t("lCity"),g("city")],[t("lArea"),g("area")],[t("lFreq"),g("freq")],[t("lDate"),g("date")],[t("lNotes"),g("notes")]];
+ return t("reqL")+"\n"+rows.filter(function(r){return r[1]}).map(function(r){return r[0]+": "+r[1]}).join("\n")}
+$("#qf0").onsubmit=function(e){e.preventDefault();var f=e.target;location.hash="#quote";setTimeout(function(){var q=$("#qf");q.svc.value=f.svc.value;q.name.value=f.name.value;q.phone.value=f.phone.value;q.city.focus()},60)};
+$("#qf").onsubmit=function(e){e.preventDefault();var f=e.target,s=summary(f),ok=$("#ok");
+ var wa=CFG.phone?'<a class="btn sm" target="_blank" rel="noopener" href="https://wa.me/'+CFG.phone+'?text='+encodeURIComponent(s)+'">'+t("okWa")+'</a> ':"";
+ ok.innerHTML='<b>'+t("okT")+'</b><p style="margin-top:6px">'+(CFG.phone?"":t("okNo"))+'</p><pre>'+esc(s)+'</pre>'+wa+'<button type="button" class="btn sm o" id="cp" style="color:#0b1f3a;border-color:#0b1f3a">'+t("copy")+'</button>';
+ ok.style.display="block";
+ $("#cp").onclick=function(){var b=this;(navigator.clipboard?navigator.clipboard.writeText(s):Promise.reject()).then(function(){b.textContent=t("copied")}).catch(function(){var r=document.createRange();r.selectNodeContents(ok.querySelector("pre"));var se=getSelection();se.removeAllRanges();se.addRange(r)})};
+ ok.scrollIntoView({behavior:"smooth",block:"center"})};
+apply();route();
+</script>
+</body></html>
